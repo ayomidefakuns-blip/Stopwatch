@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #121212, #2c2c2c);
+  color: #f1f1f1;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  text-align: center;
+}
+
+#display {
+  font-size: 3.5rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  background-color: #000;
+  color: #00ff7f;
+  padding: 20px 40px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+/* Button colors */
+#start {
+  background-color: #00ff7f;
+  color: #000;
+}
+
+#stop {
+  background-color: #ff4d4d;
+  color: #fff;
+}
+
+#reset {
+  background-color: #1e90ff;
+  color: #fff;
+}
+
+#lap {
+  background-color: #ffa500;
+  color: #fff;
+}
+
+#theme-toggle {
+  background-color: #555;
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* Laps list */
+#laps {
+  list-style: none;
+  margin-top: 10px;
+  text-align: left;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+#laps li {
+  padding: 5px 10px;
+  border-bottom: 1px solid #444;
+  font-family: monospace;
+}
+
+/* Dark theme */
+body.dark-theme {
+  background: linear-gradient(135deg, #121212, #2c2c2c);
+  color: #f1f1f1;
+}
+
+/* Light theme */
+body:not(.dark-theme) {
+  background: linear-gradient(135deg, #f4f4f4, #e0e0e0);
+  color: #222;
+}
+
+body:not(.dark-theme) #display {
+  background: #fff;
+  color: #007f5f;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+body:not(.dark-theme) #theme-toggle {
+  background-color: #ddd;
+  color: #000;
+}
